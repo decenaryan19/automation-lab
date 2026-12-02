@@ -1,0 +1,28 @@
+# Automation Lab
+
+Small, working pieces of the automations I build for clients: n8n workflows, GoHighLevel helpers, webhook tools, AI prompts with JSON output, and the tests that keep them from breaking.
+
+One small build at a time. Each folder runs on its own and has its own README.
+
+**Portfolio:** https://ai.decenaryan.site
+**Case study:** [AI lead pipeline in GoHighLevel + n8n](https://ai.decenaryan.site/case-lead-pipeline)
+
+## Builds
+
+| # | Build | What it does |
+|---|---|---|
+| 001 | [Phone normalizer](day-001-phone-normalizer/) | Turns messy phone numbers into E.164 format so SMS gets delivered. Drop-in for an n8n Code node. |
+
+See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
+
+## Run the tests
+
+Needs Node.js 18 or newer. No packages to install.
+
+```
+node --test
+```
+
+## About me
+
+Ryan Decena, AI developer and automation engineer, former QA automation engineer (Sun Life Financial, Globe Telecom). I build with GoHighLevel, n8n, Make, Zapier, Airtable and the OpenAI / Claude APIs, and I test everything before handover.
