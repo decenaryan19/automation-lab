@@ -1,4 +1,7 @@
 # Daily log
 
+## 2026-12-03 · 002 Email cleaner and validator
+Cleans and validates lead emails, fixes common domain typos, returns null when invalid. 32 tests pass.
+
 ## 2026-12-03 · 001 Phone normalizer
 Cleans phone numbers to E.164 for SMS in GHL. 18 tests pass.

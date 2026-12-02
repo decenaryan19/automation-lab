@@ -12,6 +12,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | # | Build | What it does |
 |---|---|---|
 | 001 | [Phone normalizer](day-001-phone-normalizer/) | Turns messy phone numbers into E.164 format so SMS gets delivered. Drop-in for an n8n Code node. |
+| 002 | [Email cleaner and validator](day-002-email-cleaner/) | Trims, lowercases and validates emails, fixes common domain typos, returns null for bad addresses. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 
