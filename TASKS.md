@@ -5,7 +5,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 ## Lead pipeline pieces (from the case study)
 - [x] 001 Phone normalizer (PH + US numbers to E.164)
 - [x] 002 Email cleaner and validator
-- [ ] 003 Lead de-duplication: match by email or phone, merge fields
+- [x] 003 Lead de-duplication: match by email or phone, merge fields
 - [ ] 004 AI lead-scoring prompt + JSON schema check + "warm" fallback
 - [ ] 005 n8n workflow JSON: webhook -> clean -> score -> respond
 - [ ] 006 GHL API: upsert contact with tags (with a mock server for tests)

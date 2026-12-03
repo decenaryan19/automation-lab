@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-03 · 003 Lead de-duplication
+Merges duplicate leads by email or phone, including transitive matches, filling empty fields and combining tags. 10 tests pass.
+
 ## 2026-12-03 · 002 Email cleaner and validator
 Cleans and validates lead emails, fixes common domain typos, returns null when invalid. 32 tests pass.
 
