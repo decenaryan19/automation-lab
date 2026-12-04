@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-04 · 004 AI lead scoring
+Prompt builder and JSON validator for AI lead scores; bad or missing AI output falls back to a "warm" lead. 19 tests pass.
+
 ## 2026-12-03 · 003 Lead de-duplication
 Merges duplicate leads by email or phone, including transitive matches, filling empty fields and combining tags. 10 tests pass.
 
