@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-05 · 005 n8n lead workflow
+Importable n8n workflow (webhook → clean → score → respond) with tests that check its nodes, connections and Code node logic. 7 tests pass.
+
 ## 2026-12-04 · 004 AI lead scoring
 Prompt builder and JSON validator for AI lead scores; bad or missing AI output falls back to a "warm" lead. 19 tests pass.
 

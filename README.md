@@ -15,6 +15,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 002 | [Email cleaner and validator](day-002-email-cleaner/) | Trims, lowercases and validates emails, fixes common domain typos, returns null for bad addresses. Drop-in for an n8n Code node. |
 | 003 | [Lead de-duplication](day-003-lead-dedupe/) | Matches leads by email or phone (transitive), merges fields and tags into one record. Drop-in for an n8n Code node. |
 | 004 | [AI lead scoring](day-004-lead-scoring/) | Prompt builder plus strict JSON check for AI lead scores; invalid output falls back to "warm" instead of breaking the flow. Drop-in for an n8n Code node. |
+| 005 | [n8n lead intake workflow](day-005-n8n-lead-workflow/) | Importable n8n workflow: webhook, clean lead, score lead, respond with JSON. Tested by running its Code nodes. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

@@ -1,0 +1,100 @@
+{
+  "name": "Lead intake: webhook -> clean -> score -> respond",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "lead-intake",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "n1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Clean the incoming lead (simplified from day-001 / day-002)\nconst body = $input.first().json.body || $input.first().json;\nconst email = String(body.email || '').trim().toLowerCase();\nconst validEmail = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email);\nlet digits = String(body.phone || '').replace(/[^\\d+]/g, '');\nlet phone = null;\nif (/^\\+\\d{10,14}$/.test(digits)) phone = digits;\nelse if (/^09\\d{9}$/.test(digits)) phone = '+63' + digits.slice(1);\nreturn [{ json: { name: String(body.name || '').trim(), email: validEmail ? email : null, phone, message: String(body.message || '').trim() } }];"
+      },
+      "id": "n2",
+      "name": "Clean lead",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Placeholder score. Replace with an AI node + day-004 validation.\nconst lead = $input.first().json;\nlet score = 10;\nif (lead.email) score += 30;\nif (lead.phone) score += 30;\nif (lead.message.length > 20) score += 30;\nconst label = score >= 80 ? 'hot' : score >= 50 ? 'warm' : 'cold';\nreturn [{ json: { ...lead, score, label } }];"
+      },
+      "id": "n3",
+      "name": "Score lead",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ { ok: true, score: $json.score, label: $json.label } }}",
+        "options": {}
+      },
+      "id": "n4",
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        660,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Clean lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean lead": {
+      "main": [
+        [
+          {
+            "node": "Score lead",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Score lead": {
+      "main": [
+        [
+          {
+            "node": "Respond",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
