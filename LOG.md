@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-06 · 006 GHL upsert contact
+Upserts a contact with tags through the GHL API, with a local mock server so the tests need no account. 8 tests pass.
+
 ## 2026-12-05 · 005 n8n lead workflow
 Importable n8n workflow (webhook → clean → score → respond) with tests that check its nodes, connections and Code node logic. 7 tests pass.
 

@@ -8,7 +8,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 - [x] 003 Lead de-duplication: match by email or phone, merge fields
 - [x] 004 AI lead-scoring prompt + JSON schema check + "warm" fallback
 - [x] 005 n8n workflow JSON: webhook -> clean -> score -> respond
-- [ ] 006 GHL API: upsert contact with tags (with a mock server for tests)
+- [x] 006 GHL API: upsert contact with tags (with a mock server for tests)
 - [ ] 007 Retry helper for HTTP 429 / 5xx with backoff
 - [ ] 008 Error alert payload builder (email / Slack)
 - [ ] 009 Airtable logger: lead source + score row
