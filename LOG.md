@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-08 · 008 Error alert builder
+Builds a clean error alert with secrets redacted and formats it for Slack or email. 7 tests pass.
+
 ## 2026-12-07 · 007 Retry helper
 Retries HTTP 429 / 5xx and network errors with exponential backoff, honoring Retry-After. 10 tests pass.
 
