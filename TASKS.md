@@ -11,7 +11,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 - [x] 006 GHL API: upsert contact with tags (with a mock server for tests)
 - [x] 007 Retry helper for HTTP 429 / 5xx with backoff
 - [x] 008 Error alert payload builder (email / Slack)
-- [ ] 009 Airtable logger: lead source + score row
+- [x] 009 Airtable logger: lead source + score row
 
 ## Webhooks and APIs
 - [ ] 010 Local webhook tester: log every request to a file

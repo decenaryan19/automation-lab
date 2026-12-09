@@ -19,6 +19,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 006 | [GHL upsert contact](day-006-ghl-upsert/) | Builds a clean upsert body and sends it to the GoHighLevel contacts API with tags; tested against a local mock server. Drop-in for an n8n Code node. |
 | 007 | [Retry helper](day-007-retry-helper/) | Retries HTTP 429 / 5xx and network errors with exponential backoff and Retry-After support. Drop-in for an n8n Code node. |
 | 008 | [Error alert payload builder](day-008-error-alert/) | Builds a clean, secret-redacted error alert and formats it for Slack or email. Drop-in for an n8n Code node. |
+| 009 | [Airtable logger](day-009-airtable-logger/) | Builds clean Airtable rows (source + score, with fallbacks) and logs them in batches of 10. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

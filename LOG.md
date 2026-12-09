@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-09 · 009 Airtable logger
+Builds clean lead rows (source, score, contact) and logs them to Airtable in batches of 10, tested with a fake fetch. 7 tests pass.
+
 ## 2026-12-08 · 008 Error alert builder
 Builds a clean error alert with secrets redacted and formats it for Slack or email. 7 tests pass.
 
