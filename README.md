@@ -20,6 +20,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 007 | [Retry helper](day-007-retry-helper/) | Retries HTTP 429 / 5xx and network errors with exponential backoff and Retry-After support. Drop-in for an n8n Code node. |
 | 008 | [Error alert payload builder](day-008-error-alert/) | Builds a clean, secret-redacted error alert and formats it for Slack or email. Drop-in for an n8n Code node. |
 | 009 | [Airtable logger](day-009-airtable-logger/) | Builds clean Airtable rows (source + score, with fallbacks) and logs them in batches of 10. Drop-in for an n8n Code node. |
+| 010 | [Local webhook tester](day-010-webhook-tester/) | Local server that logs every webhook request to a JSON Lines file, with secret headers redacted. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

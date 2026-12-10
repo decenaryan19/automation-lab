@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-10 · 010 Local webhook tester
+Local HTTP server that logs every request (method, URL, headers, body) to a JSON Lines file with secret headers redacted. 6 tests pass.
+
 ## 2026-12-09 · 009 Airtable logger
 Builds clean lead rows (source, score, contact) and logs them to Airtable in batches of 10, tested with a fake fetch. 7 tests pass.
 
