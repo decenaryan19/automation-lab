@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-11 · 011 HMAC webhook signature check
+Verifies webhook HMAC signatures in constant time with optional timestamp tolerance against replays. 12 tests pass.
+
 ## 2026-12-10 · 010 Local webhook tester
 Local HTTP server that logs every request (method, URL, headers, body) to a JSON Lines file with secret headers redacted. 6 tests pass.
 
