@@ -22,6 +22,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 009 | [Airtable logger](day-009-airtable-logger/) | Builds clean Airtable rows (source + score, with fallbacks) and logs them in batches of 10. Drop-in for an n8n Code node. |
 | 010 | [Local webhook tester](day-010-webhook-tester/) | Local server that logs every webhook request to a JSON Lines file, with secret headers redacted. |
 | 011 | [HMAC webhook signature check](day-011-hmac-check/) | Verifies a webhook signature (HMAC sha256/sha1) in constant time, with optional replay protection. Drop-in for an n8n Code node. |
+| 012 | [Facebook Lead Ads to clean lead](day-012-fb-lead-ads/) | Turns a Facebook Lead Ads Graph API lead (and webhook ids) into a flat, validated lead object. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

@@ -16,7 +16,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 ## Webhooks and APIs
 - [x] 010 Local webhook tester: log every request to a file
 - [x] 011 HMAC webhook signature check
-- [ ] 012 Facebook Lead Ads payload -> clean lead object
+- [x] 012 Facebook Lead Ads payload -> clean lead object
 - [ ] 013 Google Sheets row -> GHL contact mapper
 
 ## QA for automations

@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-12 · 012 Facebook Lead Ads to clean lead
+Extracts lead ids from the webhook and flattens the Graph API field_data into a validated lead object. 6 tests pass.
+
 ## 2026-12-11 · 011 HMAC webhook signature check
 Verifies webhook HMAC signatures in constant time with optional timestamp tolerance against replays. 12 tests pass.
 
