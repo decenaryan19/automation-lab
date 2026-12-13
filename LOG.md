@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-13 · 013 Google Sheets row to GHL contact mapper
+Maps sheet rows with loose headers to a clean GHL contact body (names, phone, tags, custom fields) with per-row errors. 8 tests pass.
+
 ## 2026-12-12 · 012 Facebook Lead Ads to clean lead
 Extracts lead ids from the webhook and flattens the Graph API field_data into a validated lead object. 6 tests pass.
 
