@@ -20,7 +20,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 - [x] 013 Google Sheets row -> GHL contact mapper
 
 ## QA for automations
-- [ ] 014 Playwright test: submit a funnel form and check the thank-you page
+- [x] 014 Playwright test: submit a funnel form and check the thank-you page
 - [ ] 015 Test data generator: 50 fake leads with edge cases
 - [ ] 016 Contract test: check a webhook payload against a JSON schema
 
