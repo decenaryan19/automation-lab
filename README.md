@@ -25,6 +25,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 012 | [Facebook Lead Ads to clean lead](day-012-fb-lead-ads/) | Turns a Facebook Lead Ads Graph API lead (and webhook ids) into a flat, validated lead object. Drop-in for an n8n Code node. |
 | 013 | [Google Sheets row to GHL contact](day-013-sheet-to-ghl/) | Maps sheet rows with messy headers to a clean GoHighLevel contact body: names, E.164 phone, tags, custom fields. Drop-in for an n8n Code node. |
 | 014 | [Playwright funnel form test](day-014-playwright-funnel/) | Playwright test that submits a funnel form and checks the thank-you page, plus empty and bad-email cases. Config via env vars. |
+| 015 | [Test data generator](day-015-test-data/) | Seeded generator of 50 fake leads with edge cases (bad emails and phones, odd names, duplicates) for testing automations. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

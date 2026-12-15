@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-15 · 015 Test data generator
+Seeded generator of fake leads where half carry known edge cases (bad emails, phones, odd names, duplicates), with expected-outcome hints. 8 tests pass.
+
 ## 2026-12-14 · 014 Playwright funnel form test
 Playwright spec that submits a funnel form and checks the thank-you page plus negative cases; a node:test file checks it is well formed. 8 tests pass.
 
