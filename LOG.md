@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-16 · 016 Webhook contract test
+Small JSON-schema-style contract checker that reports every problem in a webhook payload with its path. 11 tests pass.
+
 ## 2026-12-15 · 015 Test data generator
 Seeded generator of fake leads where half carry known edge cases (bad emails, phones, odd names, duplicates), with expected-outcome hints. 8 tests pass.
 

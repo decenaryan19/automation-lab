@@ -22,7 +22,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 ## QA for automations
 - [x] 014 Playwright test: submit a funnel form and check the thank-you page
 - [x] 015 Test data generator: 50 fake leads with edge cases
-- [ ] 016 Contract test: check a webhook payload against a JSON schema
+- [x] 016 Contract test: check a webhook payload against a JSON schema
 
 ## AI helpers
 - [ ] 017 Reply classifier prompt: interested / not now / stop / question
