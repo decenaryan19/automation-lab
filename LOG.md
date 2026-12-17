@@ -1,7 +1,7 @@
 # Daily log
 
 ## 2026-12-17 · 017 Reply classifier
-Prompt builder and strict JSON check that labels replies interested / not now / stop / question, with keyword opt-out first and a "question" fallback. 36 tests pass.
+Prompt builder and strict JSON check that labels replies interested / not now / stop / question, with keyword opt-out first and a "question" fallback. 30 tests pass.
 
 ## 2026-12-16 · 016 Webhook contract test
 Small JSON-schema-style contract checker that reports every problem in a webhook payload with its path. 11 tests pass.
