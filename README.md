@@ -27,6 +27,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 014 | [Playwright funnel form test](day-014-playwright-funnel/) | Playwright test that submits a funnel form and checks the thank-you page, plus empty and bad-email cases. Config via env vars. |
 | 015 | [Test data generator](day-015-test-data/) | Seeded generator of 50 fake leads with edge cases (bad emails and phones, odd names, duplicates) for testing automations. Drop-in for an n8n Code node. |
 | 016 | [Webhook contract test](day-016-contract-test/) | Checks a webhook payload against a JSON-schema-style contract (types, required, enum, pattern, ranges, extra fields) and lists every problem with its path. Drop-in for an n8n Code node. |
+| 017 | [Reply classifier](day-017-reply-classifier/) | Classifies prospect replies as interested / not now / stop / question with strict JSON checks; opt-out keywords are caught before the AI and bad output falls back to "question". Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 
