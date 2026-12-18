@@ -28,6 +28,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 015 | [Test data generator](day-015-test-data/) | Seeded generator of 50 fake leads with edge cases (bad emails and phones, odd names, duplicates) for testing automations. Drop-in for an n8n Code node. |
 | 016 | [Webhook contract test](day-016-contract-test/) | Checks a webhook payload against a JSON-schema-style contract (types, required, enum, pattern, ranges, extra fields) and lists every problem with its path. Drop-in for an n8n Code node. |
 | 017 | [Reply classifier](day-017-reply-classifier/) | Classifies prospect replies as interested / not now / stop / question with strict JSON checks; opt-out keywords are caught before the AI and bad output falls back to "question". Drop-in for an n8n Code node. |
+| 018 | [SMS writer](day-018-sms-writer/) | Prompt builder plus strict JSON check for AI-written texts; enforces the real SMS limit (160 GSM-7, 70 with Unicode) and falls back to a safe template. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

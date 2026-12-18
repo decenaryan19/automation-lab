@@ -26,6 +26,6 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 
 ## AI helpers
 - [x] 017 Reply classifier prompt: interested / not now / stop / question
-- [ ] 018 SMS writer prompt with 160-character check
+- [x] 018 SMS writer prompt with 160-character check
 - [ ] 019 Call-notes summarizer to CRM note format
 - [ ] 020 Prompt regression test: same inputs, check the outputs still pass

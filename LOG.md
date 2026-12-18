@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-18 · 018 SMS writer
+Prompt builder and strict JSON check for AI-written texts that enforces the real SMS limit (160 GSM-7, 70 for Unicode) and falls back to a safe template. 11 tests pass.
+
 ## 2026-12-17 · 017 Reply classifier
 Prompt builder and strict JSON check that labels replies interested / not now / stop / question, with keyword opt-out first and a "question" fallback. 30 tests pass.
 
