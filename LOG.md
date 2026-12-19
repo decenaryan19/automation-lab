@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-19 · 019 Call-notes summarizer
+Prompt builder and strict JSON check that turns AI call summaries into a plain-text CRM note with outcome, action items and follow-up date, with a manual-review fallback. 8 tests pass.
+
 ## 2026-12-18 · 018 SMS writer
 Prompt builder and strict JSON check for AI-written texts that enforces the real SMS limit (160 GSM-7, 70 for Unicode) and falls back to a safe template. 11 tests pass.
 
