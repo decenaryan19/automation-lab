@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-20 · 020 Prompt regression test
+Runs the same saved inputs through a prompt and checks outputs against simple rules, with a diff that lists regressions and fixes between runs. 7 tests pass.
+
 ## 2026-12-19 · 019 Call-notes summarizer
 Prompt builder and strict JSON check that turns AI call summaries into a plain-text CRM note with outcome, action items and follow-up date, with a manual-review fallback. 8 tests pass.
 

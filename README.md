@@ -30,6 +30,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 017 | [Reply classifier](day-017-reply-classifier/) | Classifies prospect replies as interested / not now / stop / question with strict JSON checks; opt-out keywords are caught before the AI and bad output falls back to "question". Drop-in for an n8n Code node. |
 | 018 | [SMS writer](day-018-sms-writer/) | Prompt builder plus strict JSON check for AI-written texts; enforces the real SMS limit (160 GSM-7, 70 with Unicode) and falls back to a safe template. Drop-in for an n8n Code node. |
 | 019 | [Call-notes summarizer](day-019-call-notes/) | Prompt builder plus strict JSON check that turns a call transcript summary into a plain-text CRM note (outcome, action items, follow-up date); bad output falls back to a manual-review note. Drop-in for an n8n Code node. |
+| 020 | [Prompt regression test](day-020-prompt-regression/) | Runs saved test inputs through a prompt and checks every output against rules (JSON keys, allowed values, max length, regex); lists regressions between runs. Works with any AI call, tested with a fake one. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 
