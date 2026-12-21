@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-21 · 021 Send-window checker
+Checks whether now is inside a sending window (default 08:00-20:00, optional weekdays only) in the lead's timezone and returns the next send time. 9 tests pass.
+
 ## 2026-12-20 · 020 Prompt regression test
 Runs the same saved inputs through a prompt and checks outputs against simple rules, with a diff that lists regressions and fixes between runs. 7 tests pass.
 

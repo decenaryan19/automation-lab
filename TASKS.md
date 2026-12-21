@@ -29,3 +29,15 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 - [x] 018 SMS writer prompt with 160-character check
 - [x] 019 Call-notes summarizer to CRM note format
 - [x] 020 Prompt regression test: same inputs, check the outputs still pass
+
+## Round 2: sending, QA and workflow helpers
+- [x] 021 Send-window checker: only text leads 8am-8pm in their timezone
+- [ ] 022 Idempotency key helper: skip duplicate webhook deliveries
+- [ ] 023 n8n workflow JSON: error trigger -> alert payload -> Slack
+- [ ] 024 GHL custom-field mapper: field names to ids with missing-field report
+- [ ] 025 Rate limiter: queue API calls to N per second
+- [ ] 026 AI intent extractor prompt (booking / pricing / support) with JSON check
+- [ ] 027 UTM parameter parser: URL to clean lead-source fields
+- [ ] 028 Appointment reminder scheduler: compute 24h / 2h reminder times
+- [ ] 029 Payload diff tool: compare two webhook payloads and list changes
+- [ ] 030 Workflow smoke test: post sample payloads to a webhook and check responses
