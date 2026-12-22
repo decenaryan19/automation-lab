@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-22 · 022 Idempotency key helper
+Builds a stable key per webhook delivery (event id or order-independent payload hash) and flags duplicates within a TTL. 8 tests pass.
+
 ## 2026-12-21 · 021 Send-window checker
 Checks whether now is inside a sending window (default 08:00-20:00, optional weekdays only) in the lead's timezone and returns the next send time. 9 tests pass.
 
