@@ -1,0 +1,74 @@
+{
+  "name": "Error alert: error trigger -> alert payload -> Slack",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "n1",
+      "name": "Error Trigger",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Build a clean, secret-redacted alert (simplified from day-008)\nconst item = $input.first().json;\nconst exec = item.execution || {};\nconst err = exec.error || {};\nconst redact = (s) => String(s == null ? '' : s)\n  .replace(/(bearer\\s+)[\\w.\\-]+/gi, '$1[redacted]')\n  .replace(/(api[_-]?key|token|secret|password)([\"'\\s:=]+)[^\\s\"',&]+/gi, '$1$2[redacted]')\n  .slice(0, 300);\nconst workflow = (item.workflow && item.workflow.name) || 'unknown workflow';\nconst node = exec.lastNodeExecuted || err.node?.name || 'unknown node';\nconst message = redact(err.message || 'No error message');\nconst lines = [\n  ':rotating_light: *Automation failed*',\n  '*Workflow:* ' + workflow,\n  '*Node:* ' + node,\n  '*Error:* ' + message,\n];\nif (exec.id) lines.push('*Execution:* ' + exec.id);\nif (exec.url) lines.push('<' + exec.url + '|Open execution>');\nreturn [{ json: { workflow, node, message, executionId: exec.id || null, text: lines.join('\\n') } }];"
+      },
+      "id": "n2",
+      "name": "Build alert",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $env.SLACK_WEBHOOK_URL }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ text: $json.text }) }}",
+        "options": {}
+      },
+      "id": "n3",
+      "name": "Send to Slack",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Error Trigger": {
+      "main": [
+        [
+          {
+            "node": "Build alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build alert": {
+      "main": [
+        [
+          {
+            "node": "Send to Slack",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

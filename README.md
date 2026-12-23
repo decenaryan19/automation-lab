@@ -33,6 +33,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 020 | [Prompt regression test](day-020-prompt-regression/) | Runs saved test inputs through a prompt and checks every output against rules (JSON keys, allowed values, max length, regex); lists regressions between runs. Works with any AI call, tested with a fake one. |
 | 021 | [Send-window checker](day-021-send-window/) | Checks whether it is OK to text a lead now in their own timezone (default 08:00-20:00, optional weekdays only) and returns the next send time. Drop-in for an n8n Code node. |
 | 022 | [Idempotency key helper](day-022-idempotency/) | Builds a stable key per webhook delivery (event id or payload hash) and flags repeats within a TTL so retries do not run twice. Drop-in for an n8n Code node. |
+| 023 | [n8n error to Slack workflow](day-023-n8n-error-slack/) | Importable n8n workflow: Error Trigger, builds a redacted alert, posts it to Slack via a webhook URL from an env var. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 

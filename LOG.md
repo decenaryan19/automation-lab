@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-23 · 023 n8n error-to-Slack workflow
+Importable n8n workflow: Error Trigger, a Code node that builds a secret-redacted alert, and an HTTP node posting to Slack with the URL read from an env var. 8 tests pass.
+
 ## 2026-12-22 · 022 Idempotency key helper
 Builds a stable key per webhook delivery (event id or order-independent payload hash) and flags duplicates within a TTL. 8 tests pass.
 
