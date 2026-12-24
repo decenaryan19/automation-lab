@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-24 · 024 GHL custom-field mapper
+Matches field names to GoHighLevel custom-field ids (case and punctuation tolerant) and reports missing and skipped fields. 9 tests pass.
+
 ## 2026-12-23 · 023 n8n error-to-Slack workflow
 Importable n8n workflow: Error Trigger, a Code node that builds a secret-redacted alert, and an HTTP node posting to Slack with the URL read from an env var. 8 tests pass.
 

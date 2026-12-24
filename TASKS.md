@@ -34,7 +34,7 @@ One small build per day, 15-30 minutes each. Every build must run and have at le
 - [x] 021 Send-window checker: only text leads 8am-8pm in their timezone
 - [x] 022 Idempotency key helper: skip duplicate webhook deliveries
 - [x] 023 n8n workflow JSON: error trigger -> alert payload -> Slack
-- [ ] 024 GHL custom-field mapper: field names to ids with missing-field report
+- [x] 024 GHL custom-field mapper: field names to ids with missing-field report
 - [ ] 025 Rate limiter: queue API calls to N per second
 - [ ] 026 AI intent extractor prompt (booking / pricing / support) with JSON check
 - [ ] 027 UTM parameter parser: URL to clean lead-source fields
