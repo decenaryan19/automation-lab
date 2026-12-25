@@ -1,5 +1,8 @@
 # Daily log
 
+## 2026-12-25 · 025 Rate limiter
+Queues async API calls so at most N start per time window, in order, with injectable clock for fast tests. 8 tests pass.
+
 ## 2026-12-24 · 024 GHL custom-field mapper
 Matches field names to GoHighLevel custom-field ids (case and punctuation tolerant) and reports missing and skipped fields. 9 tests pass.
 
