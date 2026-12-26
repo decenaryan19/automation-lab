@@ -1,7 +1,7 @@
 # Daily log
 
 ## 2026-12-26 · 026 AI intent extractor
-Prompt builder plus strict JSON check that labels inbound messages booking / pricing / support / other with confidence and urgency; bad AI output falls back to "other". 28 tests pass.
+Prompt builder plus strict JSON check that labels inbound messages booking / pricing / support / other with confidence and urgency; bad AI output falls back to "other". 29 tests pass.
 
 ## 2026-12-25 · 025 Rate limiter
 Queues async API calls so at most N start per time window, in order, with injectable clock for fast tests. 8 tests pass.
