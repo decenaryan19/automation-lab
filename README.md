@@ -36,6 +36,7 @@ One small build at a time. Each folder runs on its own and has its own README.
 | 023 | [n8n error to Slack workflow](day-023-n8n-error-slack/) | Importable n8n workflow: Error Trigger, builds a redacted alert, posts it to Slack via a webhook URL from an env var. |
 | 024 | [GHL custom-field mapper](day-024-ghl-field-mapper/) | Maps field names to GoHighLevel custom-field ids (by name, key or id) and reports missing and empty fields instead of silently dropping them. Drop-in for an n8n Code node. |
 | 025 | [Rate limiter](day-025-rate-limiter/) | Queues async API calls so at most N start per second, in order, with per-call error isolation. Drop-in for an n8n Code node. |
+| 026 | [AI intent extractor](day-026-intent-extractor/) | Prompt builder plus strict JSON check that labels messages as booking / pricing / support / other with urgency; invalid output falls back to "other" for human review. Drop-in for an n8n Code node. |
 
 See [LOG.md](LOG.md) for the daily log and [TASKS.md](TASKS.md) for what's next.
 
